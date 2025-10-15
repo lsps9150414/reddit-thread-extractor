@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Reddit Thread Extractor",
+  "name": "reddit-thread-extractor",
   "version": "0.1.0",
   "action": { "default_popup": "popup/popup.html" },
   "permissions": ["tabs", "scripting", "downloads"],

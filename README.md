@@ -1,4 +1,4 @@
-# Reddit Thread Extractor
+# reddit-thread-extractor
 
 A Chrome extension that extracts Reddit thread content and comments into structured JSON format.
 
@@ -41,7 +41,7 @@ The extracted JSON follows this structure:
     "comments": [
       {
         "id": "comment_id",
-        "author": "username", 
+        "author": "username",
         "text": "Comment text",
         "votes": 45,
         "url_path": "/r/subreddit/comments/thread_id/comment_id/",
