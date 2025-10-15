@@ -1,0 +1,252 @@
+[
+  {
+    "id": "ipuvjcx",
+    "author": "diablo1128",
+    "title": "People that do side projects how do you make time and motivate yourself to work on a side project",
+    "post_content": "I want to work on a side project that I think will make me some side money but I’m not to sure of course, but I still think it would be cool to build my own web application and deploy it. The problem is I have this idea but I have no motivation to actually go out and build it . I feel like once I wrap up my day at work, I just wanna chill for the rest of the day and relax. Right now I’m making a good salary working as software dev, so it’s not like I need to build a project for my resume, it’s just a personal hobby that I want to do. I am only 23 and work remote so I do still have time to work on something when I get older but my fear is that the older I get the more stubborn I’ll get and I won’t pick up on this side project. My question is how can I motivate myself to work on this side project.",
+    "votes": 76,
+    "comments": [
+      {
+        "id": "ipuvjcx",
+        "author": "diablo1128",
+        "text": "Everybody I know that works on side projects do them because they want to. They don't need to \"motivate themselves\" or \"make time\" because it's what they want to do in their free time. That does not mean they are working side projects every free second or even every day, but when they are working on them it's because they want to.\n\nIt doesn't sound like you want to work on side projects and see as something you have to force yourself to do. It sounds like you would want to do something else in your free time and if that was me then I would just do something else and not work on side projects.\n\nIf anything \"forcing yourself\" to work on side projects is going to burn you out on being a SWE long term.",
+        "votes": 76,
+        "comments": [
+          {
+            "id": "ipv1e6t",
+            "author": "Arceus42",
+            "text": "This is exactly it. Side projects shouldn't be forced, they should be something you want to do. After all, you're not being compensated for your effort.\n\nPersonally, I go through cycles. I won't do any side projects for a year, and then I'll find something I want to do, and let it consume my free time for months. I'll get 75% complete and then drop it until I find something else that interests me. Rinse and repeat.",
+            "votes": 76,
+            "comments": null
+          },
+          {
+            "id": "ipzgvo6",
+            "author": "devfuckedup",
+            "text": "Everyone has different levels of internal motivation. I love both my side projects and my job but I can tell I have to push myself harder than many other people to do anything!\n\nThat does not mean things don't get done it just means that I do have to force myself a bit but I am always so happy with the results its worth it.\n\nI hate the idea of \" you should just want to\", Not everyone is wired this way I wish I was! If I had bought into that I would still be napping on my parents couch. When I realized I was intrinsically lazy I realized I could actually do something about it.\n\nHow do I force myself? its a combination of brute \"Just do it you lazy bastard\" and tricking myself. I keep books I want to read on the couch that way when I go to lay down and watch TV I am reminded to pick up the Rust book instead. For years I wouldn't allow myself to own Video Games or even a computer running windows and the boredom became a forcing function. I still refuse to live in an area with too many \" fun\" activities or social opportunities because I just get sucked into this stuff too easily. I even gave up my car at one point to force myself to do the things that I knew down deep were better for me and that would be more rewarding long term.",
+            "votes": 76,
+            "comments": null
+          },
+          {
+            "id": "ipuvoz1",
+            "author": "kdburnernorapcap",
+            "text": "I think your correct",
+            "votes": 76,
+            "comments": null
+          },
+          {
+            "id": "ipwokca",
+            "author": "[deleted]",
+            "text": "It is like you want to go hiking or any hobby. You like it.\n\nSo, don't compare yourself to others.",
+            "votes": 76,
+            "comments": null
+          }
+        ]
+      },
+      {
+        "id": "ipuxsj1",
+        "author": "thythr",
+        "text": "cuz it's not about wanting to work on a side project, it's about wanting to work on the side project--\n\nalt text at https://xkcd.com/874/\n\nI never trust anyone who's more excited about success than about doing the thing they want to be successful at",
+        "votes": 76,
+        "comments": null
+      },
+      {
+        "id": "ipuro69",
+        "author": "javaHoosier",
+        "text": "You have to build momentum which takes a catalyst. A huge boulder is really difficult to push off a cliff but once it starts rolling it can be difficult to stop. You need to push through and just start.\n\nAnother tip is to just build mvps. Iterate and then release incrementally. You don’t need a fully featured app to release. Do just one thing. Then add features.",
+        "votes": 76,
+        "comments": null
+      },
+      {
+        "id": "ipuvmdz",
+        "author": "Maulvi-Shamsudeen",
+        "text": "motivation is bs, discipline is everything",
+        "votes": 76,
+        "comments": [
+          {
+            "id": "ipvstpx",
+            "author": "[deleted]",
+            "text": "TOP\n\nG",
+            "votes": 76,
+            "comments": null
+          }
+        ]
+      },
+      {
+        "id": "ipus3il",
+        "author": "sozer-keyse",
+        "text": "Discipline my friend. Allocate a couple of hours minimum towards it per week. Focus on making a working product before polishing it",
+        "votes": 76,
+        "comments": null
+      },
+      {
+        "id": "ipv0sfo",
+        "author": "holy_handgrenade",
+        "text": "You'll go through phases where you will be like you're describing. It's not really a lack of motivation that you're feeling though. My guess is that it's more likely that you dont think it'll go anywhere so you're at least subconsciously not wanting to throw effort that way. Only you can decide if that's the case or not.\n\nOtherwise, I dont suggest you do this during the week. You may get to that point where you want to, and that's fine, but dont start off like that. Start working on it on a weekend, where you have a full day to block out and start organizing your thoughts, making your requirements and goals and feature set, and start working through it.\n\nIt being more of a side project, getting things organized and actually knowing what code to throw down is going to be the bigger motivating factor to completing it. Right now it's just an idea in your head, so you may also be feeling overwhelmed on not knowing where to start.\n\nAnother good practice is define what a workable product is. Dont make it full featured, just define the barebones of what the product does. Add features later. It'll be easier to polish things up when you're extending something as opposed to getting stuck on trying to implement features on something that doesnt work yet.",
+        "votes": 76,
+        "comments": null
+      },
+      {
+        "id": "ipwtcu2",
+        "author": "top_of_the_scrote",
+        "text": "Part of it for me in a bad way is fear of getting fired\n\nI want to be skilled all the time, in different disciplines in case so I'm marketable\n\nEventually would like to build my own thing that makes money\n\nYeah mostly I get to build random stuff that isn't boring (to me) like my day job\n\nI'm also single/no kids or anything so I have time\n\nAlso it's a way for me to feel like I'm making progress other than making money\n\nIt is fun though too, but I'm the type to hop around/try random things",
+        "votes": 76,
+        "comments": null
+      },
+      {
+        "id": "ipvcncv",
+        "author": "rudboi12",
+        "text": "I’ve never done a side project in my live and have done pretty well",
+        "votes": 76,
+        "comments": null
+      },
+      {
+        "id": "ipvcytn",
+        "author": "Tachoron",
+        "text": "Work 4 days for company and 1 day on my own.",
+        "votes": 76,
+        "comments": null
+      },
+      {
+        "id": "ipy8rsd",
+        "author": "Ok-Performance-100",
+        "text": "how do you make time and motivate yourself to work on a side project\n\nThe main way to have time is not having kids.\n\nI am only 23 and work remote so I do still have time to work on something when I get older\n\nYou're not likely to have more time or be more energetic in the future.",
+        "votes": 76,
+        "comments": null
+      },
+      {
+        "id": "ipuse5o",
+        "author": "[deleted]",
+        "text": "",
+        "votes": 76,
+        "comments": null
+      },
+      {
+        "id": "ipux32p",
+        "author": "un-hot",
+        "text": "I don't consider myself motivated but I manage to bang out a couple of hours on a side project here and there.\n\nThe first couple of sessions are difficult if I put it down for a few weeks, but it's sort of like going to the gym, in that once it becomes part of a routine it's pretty easy to keep up.\n\nIt needs to be a project you're actively interested in, too. If I was doing something purely for learning/career advancement I'd be grinding LeetCode and studying for HFT positions. That is not what I'm doing to teach myself full stack JS.",
+        "votes": 76,
+        "comments": null
+      },
+      {
+        "id": "ipuy88j",
+        "author": "TableTopSimulator332",
+        "text": "I had a remote internship over the summer where I had very little to do.\n\nTo be honest, I just started programming. I got bored and starting making stuff. I play a lot of chess, so I made a chess website. I wanted a webscraping script I made to run on a website. So I learned backend, deployment, and API stuff.\n\nStart with an idea, a vision, and just do it. Good luck!",
+        "votes": 76,
+        "comments": null
+      },
+      {
+        "id": "ipuyb9g",
+        "author": "DomskiPlays",
+        "text": "Easy! Because I really enjoy the project I'm working on on the side. Put in 2 hours after work every other day and do as much as you can on the weekend, the progress should motivate you even further. Although, usually when I finish one it's quite hard to find the motivation to start the next one. But maybe what I'm really missing there is inspiration",
+        "votes": 76,
+        "comments": null
+      },
+      {
+        "id": "ipv66xd",
+        "author": "[deleted]",
+        "text": "Idk I get off work at like 4, and then I still have about half the day remaining.\n\nSome days I am motivated to work on my projects, some days I am not. I don’t go out of my way to motivate myself.",
+        "votes": 76,
+        "comments": null
+      },
+      {
+        "id": "ipvbi2t",
+        "author": "productive-guy",
+        "text": "Start small. First find your why and then you would get your how!",
+        "votes": 76,
+        "comments": null
+      },
+      {
+        "id": "ipvhiv9",
+        "author": "Logical-Idea-1708",
+        "text": "My kids are my side project 👀 In fact, they’re a second job 😂",
+        "votes": 76,
+        "comments": [
+          {
+            "id": "ipwirgb",
+            "author": "[deleted]",
+            "text": "This lol! i used to dev in my freetime, but now my wife and 2 kids are the only side project that Im ever gonna get to work on haha",
+            "votes": 76,
+            "comments": null
+          }
+        ]
+      },
+      {
+        "id": "ipvm4dw",
+        "author": "DustinBrett",
+        "text": "Been on the same one for 20 months now and still loving making it. The project motivates me, and the opportunity to do problem solving.",
+        "votes": 76,
+        "comments": null
+      },
+      {
+        "id": "ipvm695",
+        "author": "GGprime",
+        "text": "My side projects consist of contracts - Even though Im very disciplined, it helps alot knowing that there is a crucial deadline. The few side projects that I do as a hobby are usually very long construction sites...",
+        "votes": 76,
+        "comments": null
+      },
+      {
+        "id": "ipvquo9",
+        "author": "ironichaos",
+        "text": "I really wanted to learn flutter and make my app idea a reality (i doubt it will ever become popular but may as well try and gain some skills). I always got stuck in the UI/UX phase so I paid someone on Fiverr to do the design for me. I found it much easier to get started on it when I knew what i needed to implement vs start from scratch. Also, don’t go crazy in scope at the start. A monolith backed by fire base/supabase is more than you need to start.",
+        "votes": 76,
+        "comments": null
+      },
+      {
+        "id": "ipw81k3",
+        "author": "n8dawg444",
+        "text": "For me I just enjoy working on side projects in my free time. I also like to do an hour or so in the morning before I start work while I drink my coffee. I do work on a project that is related to one of my hobbies so that may be the “motivation” to work on it. If you don’t enjoy working on them, don’t work on them though. I think it will burn people out working when they don’t want to",
+        "votes": 76,
+        "comments": null
+      },
+      {
+        "id": "ipweik0",
+        "author": "EngineeredPapaya",
+        "text": "You don't have to do side projects.\n\nI work on mine because I want to, and I like having something to chip away at in my own pace whenever I want. You seem like you don't want to do a side project, so why make yourself do it?",
+        "votes": 76,
+        "comments": null
+      },
+      {
+        "id": "ipwjrgc",
+        "author": "[deleted]",
+        "text": "Honestly I’m driven by the desire to learn about something and how to do it.",
+        "votes": 76,
+        "comments": null
+      },
+      {
+        "id": "ipxd6nu",
+        "author": "lhorie",
+        "text": "The general advice to beat procrastination is to just do one task in your project, any task, no matter how small. If you find yourself constantly getting distracted from your project within a single focus session, then yeah, you don't really \"want\" it hard enough, and you may as well just be honest with yourself.\n\nFor me, ironically having less time (after my first kid was born) helped, because it forced me to fit the side project into a schedule. I'd work on the project on the subway during commute and after putting the kid to sleep. So if evenings aren't working for you, maybe try mornings. Working on a schedule can help if the time constraints force you to leave loose ends between one jam session to the next because those small things are tasks that you can do to get over procrastination at the beginning of each session.",
+        "votes": 76,
+        "comments": null
+      },
+      {
+        "id": "ipxsrmw",
+        "author": "RoboticJello",
+        "text": "I'm in the same boat. I have a project I want to do but after work I don't want to keep looking at a computer screen and coding.\n\nSo I've just started really small. Just do the bare minimum to get something started. Don't worry about AWS or scalability or optimization or lots of features. Just throw something together in a hand full of hours. If you like it, you'll be motivated to take it up a notch. If not, then your idea probably isn't worth pursuing.",
+        "votes": 76,
+        "comments": null
+      },
+      {
+        "id": "ipxyswf",
+        "author": "zickige_zicke",
+        "text": "I think it comes down to know why do you want to do the side project ? Is it money ? Is it fame ? Or does your project solve an actual problem ? Because if your answer to the last question were yes, you wouldnt be asking this question here",
+        "votes": 76,
+        "comments": null
+      },
+      {
+        "id": "ipzgbuw",
+        "author": "devfuckedup",
+        "text": "Its a constant struggle for me. But as I have gotten older I finally hit the \" well if I don't do this now I am never going to point\" Yes it has affected my performance at work but whats the point of going to work every day for years if you don't get to do any of the stuff you really want to do.",
+        "votes": 76,
+        "comments": null
+      },
+      {
+        "id": "ipzhd8y",
+        "author": "futaba009",
+        "text": "My idea of a side project comes with two rewards from it:\n\nI will use this side project to learn a new language or become a better software engineer.\n\nI will use this side project to make money on the side And hope for the best from this app that I made.",
+        "votes": 76,
+        "comments": null
+      }
+    ]
+  }
+]
